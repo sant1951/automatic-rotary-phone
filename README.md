@@ -1,6 +1,8 @@
 # automatic-rotary-phone
-Linux Lubuntu
-Hey World
-I am a music lover, just turned 33 y.o. and I'm almost dont with univeristy- 2028 Bachlor of Arts in Music 
+DEBIAN/UBUNTU based
+
+Hey open World!
+(Goodbye Windows...)
+I am a music lover, who just turned 33 y.o.(born 1993) After a 10+ year delay, I finally transferred to Cal State univeristy-  for 2028 Bachlor of Arts in Music 
 My primary interests are old pianos, computers, and world music. 
-My languages are English, some German and Spanish
+My languages spoken are English, plus some German and Spanish
